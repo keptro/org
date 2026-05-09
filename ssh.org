@@ -1,0 +1,10 @@
+#+STARTUP: indent
+
+* ssh basic knowledge
+
+** Introduction
+
+
+** How to use
+first make sure your computer have SSH and SSH is wroking
+you can type 'which ssh' to confirm.
